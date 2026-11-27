@@ -1,0 +1,33 @@
+{
+  "id": "mysql-community",
+  "recipe": "mysql-community-v1",
+  "version": "8.4.13.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-mysql-community#readme",
+  "official": "https://www.mysql.com/products/community/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "MySQL Community Server",
+      "auth": "Oracle and MySQL contributors",
+      "descript": "Run MySQL 8.4 LTS with persistent SQL storage and a dedicated database login for your applications.",
+      "important": "Connect on TCP port 19278. Initial credentials are in the app data directory. Intel and AMD systems require x86-64-v2 or later.",
+      "release_note": "Initial TOS package based on MySQL Community Server 8.4.13.1."
+    },
+    "zh-cn": {
+      "name": "MySQL Community Server",
+      "auth": "Oracle 及 MySQL 贡献者",
+      "descript": "运行 MySQL 8.4 LTS，持久存储 SQL 数据，并为应用提供独立的数据库登录账号。",
+      "important": "使用 TCP 19278 端口连接，初始凭据位于应用数据目录。Intel 和 AMD 系统需支持 x86-64-v2 或更新的指令集。",
+      "release_note": "基于 MySQL Community Server 8.4.13.1 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "MySQL Community Server",
+      "auth": "Oracle 及 MySQL 貢獻者",
+      "descript": "執行 MySQL 8.4 LTS，持久儲存 SQL 資料，並為應用程式提供獨立的資料庫登入帳戶。",
+      "important": "使用 TCP 19278 連接埠，初始憑證位於應用程式資料目錄。Intel 和 AMD 系統須支援 x86-64-v2 或更新的指令集。",
+      "release_note": "以 MySQL Community Server 8.4.13.1 為基礎的首個 TOS 版本。"
+    }
+  }
+}
