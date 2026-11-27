@@ -1,6 +1,6 @@
 # MySQL Community Server for TOS 7
 
-This package runs Oracle MySQL Community Server 8.4.13.1 from the Docker Official Image. Its Oracle Linux 9 base requires x86-64-v2 or later on Intel and AMD systems, or Armv8.0-A on 64-bit ARM. [Oracle Linux architecture requirements](https://docs.oracle.com/en/operating-systems/oracle-linux/9/relnotes9.0/ol9-AboutOracleLinux9.html)
+This package runs Oracle MySQL Community Server 8.4.13 from the Docker Official Image tagged `8.4.13.1`. Its Oracle Linux 9 base requires x86-64-v2 or later on Intel and AMD systems, or Armv8.0-A on 64-bit ARM. [Oracle Linux architecture requirements](https://docs.oracle.com/en/operating-systems/oracle-linux/9/relnotes9.0/ol9-AboutOracleLinux9.html)
 
 1. Install the package for your NAS architecture and start it in App Center. Wait for Docker Manager to report that initialization has finished and the `mysql` service is healthy.
 2. Open a Docker Manager terminal in the `mysql` container. Read the initial application password from `/var/lib/mysql/.tos-credentials/app-password`. Connect with the `tosmysql` account to the `appdb` schema.
